@@ -2,3 +2,5 @@ its me shayan
 currently in s3 csd
 
 abhiram ro talking about git
+
+goint to try git checkout main
